@@ -1,0 +1,102 @@
+{
+  "name": "@webship.co/workspace-statamic",
+  "version": "1.0.0",
+  "description": "Statamic for Webship Workspace: the builder (`cmd-statamic-project.sh`, a site of the flat-file CMS as its free Solo edition, on the Laravel stack with SQLite, at the releases the plugin pins), its CLI tool (`cmd-tools-statamic-please.sh`), the default account, sample data (the free starter kit, a field of sets and a sample entry), the Statamic step pack in the testing setup, and its AI agents, skills, commands and prompts. Needs the Laravel plugin.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webship/workspace-statamic.git"
+  },
+  "files": [
+    "dist/src",
+    "ai",
+    "commands",
+    "features",
+    "scripts",
+    "testing",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "workspacePlugin": {
+    "name": "statamic",
+    "label": "Statamic",
+    "summary": "A builder for Statamic sites (the free Solo edition) on the Laravel stack, with sample content and the step pack",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "laravel",
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-statamic-project.sh",
+        "commands/cmd-tools-statamic-please.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-statamic.sh"
+      ],
+      "args": [
+        "scripts/args/arg-statamic.sh",
+        "scripts/args/arg-statamic-please.sh"
+      ],
+      "machine": [
+        "scripts/statamic-site.php",
+        "testing/site.feature"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/statamic-site-builder.md",
+        "ai/agents/statamic-tester.md"
+      ],
+      "skills": [
+        "ai/skills/statamic-scenarios"
+      ],
+      "commands": [
+        "ai/commands/statamic-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/statamic-build-and-test.md"
+      ]
+    },
+    "features": [
+      "features/statamic.feature"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.11",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
