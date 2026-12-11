@@ -1,0 +1,14 @@
+{
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-data` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "--run \"": "--run \"",
+  "--run \"about\"`.": "--run \"about\"`.",
+  ".ddev.site; its Control Panel is at /cp.": ".ddev.site؛ ولوحة التحكم الخاصة به على /cp.",
+  "` sets up webship-js with the Statamic step pack (in place of the Laravel one); `--run` runs the suite.": "` يجهّز webship-js مع حزمة خطوات Statamic (بدلًا من حزمة Laravel)؛ ويشغّل `--run` مجموعة الاختبارات.",
+  "`bash cmd-statamic-project.sh": "`bash cmd-statamic-project.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "Artisan through the Laravel plugin's tool: `bash cmd-tools-laravel-artisan.sh": "Artisan عبر أداة إضافة Laravel: `bash cmd-tools-laravel-artisan.sh",
+  "Its CLI: `bash cmd-tools-statamic-please.sh": "واجهة أوامره: `bash cmd-tools-statamic-please.sh",
+  "on SQLite with no database container, on DDEV at https://": "على SQLite دون حاوية قاعدة بيانات، على DDEV على https://",
+  "Statamic": "Statamic",
+  "A builder for Statamic sites (the free Solo edition) on the Laravel stack, with sample content and the step pack": "منشئ لمواقع Statamic (إصدار Solo المجاني) على منظومة Laravel، مع محتوى نموذجي وحزمة الخطوات"
+}

@@ -1,0 +1,12 @@
+[
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):",
+  "--run \"",
+  "--run \"about\"`.",
+  ".ddev.site; its Control Panel is at /cp.",
+  "` sets up webship-js with the Statamic step pack (in place of the Laravel one); `--run` runs the suite.",
+  "`bash cmd-statamic-project.sh",
+  "`bash cmd-tools-testing.sh",
+  "Artisan through the Laravel plugin's tool: `bash cmd-tools-laravel-artisan.sh",
+  "Its CLI: `bash cmd-tools-statamic-please.sh",
+  "on SQLite with no database container, on DDEV at https://"
+]
