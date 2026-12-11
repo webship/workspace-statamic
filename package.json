@@ -1,6 +1,6 @@
 {
   "name": "@webship.co/workspace-statamic",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Statamic for Webship Workspace: the builder (`cmd-statamic-project.sh`, a site of the flat-file CMS as its free Solo edition, on the Laravel stack with SQLite, at the releases the plugin pins), its CLI tool (`cmd-tools-statamic-please.sh`), the default account, sample data (the free starter kit, a field of sets and a sample entry), the Statamic step pack in the testing setup, and its AI agents, skills, commands and prompts. Needs the Laravel plugin.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
