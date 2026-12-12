@@ -114,6 +114,10 @@ unchanged) and puts the Statamic pack's in.
 | Command | `statamic-test` | `/statamic-test <site> [feature or tag]`: set the stack up, run, report |
 | Prompt | `statamic-build-and-test` | Build a site with its account and sample content, then prove it with its first feature |
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC, see [LICENSE](LICENSE). The plugin builds the CMS from its own packages; it holds none of its code.
