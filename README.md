@@ -1,5 +1,9 @@
 # @webship.co/workspace-statamic
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-statamic) · [GitHub](https://github.com/webship/workspace-statamic) · [Issues](https://github.com/webship/workspace-statamic/issues) · [Changelog](https://github.com/webship/workspace-statamic/blob/1.0.x/CHANGELOG.md) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/statamic) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Statamic, the flat-file CMS built on Laravel, for the [Webship Workspace](https://github.com/webship/workspace),
 container-based (DDEV by default). Only its free **Solo** edition: the plugin writes no licence key, keeps Pro off and
 signs in to no account of the vendor. The plugin brings:
@@ -22,6 +26,8 @@ bash core/scripts/plugins.sh --require @webship.co/workspace-statamic --with-nee
 bash core/scripts/plugins.sh --activate statamic --with-needs
 bash core/scripts/plugins.sh --install statamic --with-needs
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require statamic --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The plugin has nothing to configure.
 
@@ -117,6 +123,16 @@ unchanged) and puts the Statamic pack's in.
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Statamic (the build makes them with its own tools).
+
+| User | Role in Statamic | What they can do |
+| --- | --- | --- |
+| `administrator` | super user (free Core edition, one admin account) | Everything |
+
+Roles as Statamic documents them: https://statamic.dev/licensing
 
 ## License
 
