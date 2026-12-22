@@ -6,6 +6,10 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+### Fixed
+
+- The builder pins statamic/cms 6.45.0 and laravel/framework 13.49.0: 6.44.2 and 13.45.0 are blocked by security advisories (#13).
+
 ## [1.0.3] - 2026-12-17
 
 ### Changed

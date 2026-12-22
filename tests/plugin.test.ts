@@ -74,7 +74,7 @@ test('the functions carry the names the core\'s tools look for, pin the releases
   }
   assert.doesNotMatch(src, /^function laravel_[a-z_]+\(\)/m, 'the Laravel plugin\'s functions are used, not redefined');
   assert.match(src, /STATAMIC_SKELETON='6\.5\.5'/);
-  assert.match(src, /STATAMIC_CMS='6\.44\.2'/);
+  assert.match(src, /STATAMIC_CMS='6\.45\.0'/);
   assert.match(src, /STATAMIC_KIT_VERSION='2\.0\.0'/);
   assert.match(src, /--statamic-pro-enabled=false/, 'Pro stays off');
   assert.match(src, /--statamic-license-key= /, 'no licence key');
@@ -128,7 +128,7 @@ test('the testing hook takes the Laravel hook\'s pack, registry and feature out,
     fs.mkdirSync(path.join(dir, 'tests', 'features'), { recursive: true });
     fs.writeFileSync(path.join(dir, '.ddev', 'config.yaml'), 'name: site1\ntype: laravel\ndocroot: public\n');
     fs.writeFileSync(path.join(dir, '.ddev', 'config.statamic.yaml'), 'web_environment: []\n');
-    fs.writeFileSync(path.join(dir, 'composer.json'), JSON.stringify({ require: { 'statamic/cms': '6.44.2' } }));
+    fs.writeFileSync(path.join(dir, 'composer.json'), JSON.stringify({ require: { 'statamic/cms': '6.45.0' } }));
     fs.writeFileSync(path.join(dir, 'cucumber.js'), AFTER_LARAVEL);
     fs.writeFileSync(path.join(dir, 'tests', 'features', 'site.feature'), 'Feature: a starter-kit app\n');
     fs.writeFileSync(path.join(dir, 'package.json'), JSON.stringify({ name: 'site1', type: 'module', devDependencies: { 'webship-js': '^2.0.20', '@webship-js/laravel-steps': '^2.0.0' } }, null, 2));

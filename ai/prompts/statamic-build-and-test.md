@@ -13,7 +13,7 @@ Build the Statamic site named <name> with its default account and the sample con
 # a pull request of this work: its Checkpoints list last; "Reviewed by a human" and "Code review by maintainers" are never ticked by an agent
 
 1. bash cmd-statamic-project.sh <name> --install --add-users --sample-data
-   (the skeleton 6.5.5 with the CMS 6.44.2 on Laravel 13.45.0, the free Solo edition on SQLite, the default account administrator@example.com its super user, the free starter kit, the field of sets "Sections" and the entry "Field notes")
+   (the skeleton 6.5.5 with the CMS 6.45.0 on Laravel 13.49.0, the free Solo edition on SQLite, the default account administrator@example.com its super user, the free starter kit, the field of sets "Sections" and the entry "Field notes")
 2. bash cmd-tools-statamic-please.sh <name> --counts
    tell me what the site holds
 3. bash cmd-tools-testing.sh <name>

@@ -36,8 +36,8 @@ readonly STATAMIC_STEPS_VERSION='^2.0.0';
 # The releases the builder installs, the ones the step pack is proven on: the skeleton, the CMS, the framework under
 # it, and the free starter kit (MIT) of the sample content.
 readonly STATAMIC_SKELETON='6.5.5';
-readonly STATAMIC_CMS='6.44.2';
-readonly STATAMIC_FRAMEWORK='13.45.0';
+readonly STATAMIC_CMS='6.45.0';
+readonly STATAMIC_FRAMEWORK='13.49.0';
 readonly STATAMIC_KIT='statamic/starter-kit-starters-creek';
 readonly STATAMIC_KIT_VERSION='2.0.0';
 

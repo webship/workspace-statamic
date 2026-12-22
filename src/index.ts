@@ -40,7 +40,7 @@ export function assistantContext(): string {
   return [
     'Statamic (a plugin, @webship.co/workspace-statamic, which needs the Laravel plugin), the flat-file CMS: a site is built with',
     '`bash cmd-statamic-project.sh <name> --install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):',
-    'the skeleton 6.5.5 with the CMS 6.44.2 on Laravel 13.45.0, the releases the plugin pins, as the free Solo edition (no licence key, Pro off),',
+    'the skeleton 6.5.5 with the CMS 6.45.0 on Laravel 13.49.0, the releases the plugin pins, as the free Solo edition (no licence key, Pro off),',
     'on SQLite with no database container, on DDEV at https://<name>.ddev.site; its Control Panel is at /cp.',
     'Solo has one account and no roles: `--install` makes the workspace account its super user, or with `--add-users` the default account administrator@example.com.',
     '`--sample-data` adds the free starter kit "Starter\'s Creek" 2.0.0 (MIT: its blog, pages, topics, navigation, assets, Settings globals and front end), a field of sets "Sections" in the blog blueprint and the entry "Field notes" that fills it.',
