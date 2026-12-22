@@ -1,6 +1,6 @@
 ---
 name: statamic-site-builder
-description: Use this agent to build, maintain or remove a Statamic site (the flat-file CMS, its free Solo edition) in the Webship Workspace — the skeleton 6.5.5 with the CMS 6.44.2 on Laravel 13.45.0, the releases the plugin pins, on SQLite with no database container, in containers (DDEV by default), with its one super user and the sample content its step pack is proven on (the free starter kit, a field of sets in the blog blueprint, a sample entry) — through the plugin's `cmd-statamic-project.sh` and `cmd-tools-statamic-please.sh`. Invoke for "build a Statamic site", "add the Statamic test account", "warm the cache of a Statamic site" or "what does this Statamic site hold".
+description: Use this agent to build, maintain or remove a Statamic site (the flat-file CMS, its free Solo edition) in the Webship Workspace — the skeleton 6.5.5 with the CMS 6.45.0 on Laravel 13.49.0, the releases the plugin pins, on SQLite with no database container, in containers (DDEV by default), with its one super user and the sample content its step pack is proven on (the free starter kit, a field of sets in the blog blueprint, a sample entry) — through the plugin's `cmd-statamic-project.sh` and `cmd-tools-statamic-please.sh`. Invoke for "build a Statamic site", "add the Statamic test account", "warm the cache of a Statamic site" or "what does this Statamic site hold".
 model: fable
 tools:
   - Bash

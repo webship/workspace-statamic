@@ -8,7 +8,7 @@ Statamic, the flat-file CMS built on Laravel, for the [Webship Workspace](https:
 container-based (DDEV by default). Only its free **Solo** edition: the plugin writes no licence key, keeps Pro off and
 signs in to no account of the vendor. The plugin brings:
 
-- **a builder**, `cmd-statamic-project.sh`: a real site, the skeleton 6.5.5 with the CMS 6.44.2 on Laravel 13.45.0
+- **a builder**, `cmd-statamic-project.sh`: a real site, the skeleton 6.5.5 with the CMS 6.45.0 on Laravel 13.49.0
   (the releases the plugin pins), on SQLite with no database container, its one super user, and sample content: the
   free starter kit "Starter's Creek" 2.0.0 (MIT), a field of sets in the blog blueprint and a sample entry that fills
   it;
